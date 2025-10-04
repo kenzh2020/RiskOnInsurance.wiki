@@ -1,4 +1,4 @@
-### Segregated Fund
+
 Saving for your retirement. Three different guarantee options:
 
 > **1. GIF 75/75**
