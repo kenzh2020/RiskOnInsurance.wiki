@@ -21,3 +21,7 @@ Saving for your retirement. Three different guarantee options:
 
 
 ***
+CIA regulation on valuation of Segregated fund guarantee:
+* assumption: lapse rates, mortality and expense
+* market risk assumption for stochastic scenarios for minimum guarantees
+* capital requirement under LICAT
