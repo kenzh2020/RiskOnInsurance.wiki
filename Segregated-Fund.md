@@ -27,11 +27,13 @@ CIA regulation on valuation of Segregated fund guarantee:
 * capital requirement under LICAT
 
 Risk control includes:
-* highly sensitive to interest rate movements, equity market fluctuation (volatility), guarantee in the money under market downturn sigificantly increase liabilities
+* Valuation highly sensitive to interest rate movements, equity market fluctuation (volatility), guarantee in the money under market downturn sigificantly increase liabilities
 * LICAT transition from factor based to risk based approach
 * data quality issue, frequent recalibration
 * CIA and OSFI swap rate discounting assumption, capital smoothing mechanism
 * CSM movement to include in capital calculation under IFRS17
 * hedging effectiveness reflected in P&L volatility and capital strain
+* Dynamic lapse in liability estimation
+* policyholder reset behavior and withdrawals
 
 
