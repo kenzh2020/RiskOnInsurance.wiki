@@ -21,12 +21,12 @@ Saving for your retirement. Three different guarantee options:
 
 
 ***
-> CIA regulation on valuation of Segregated fund guarantee:
+> **CIA regulation on valuation of Segregated fund guarantee:**
 * assumption: lapse rates, mortality and expense
 * market risk assumption for stochastic scenarios for minimum guarantees
 * capital requirement under LICAT
 
-> Risk control includes:
+> **Risk control includes:**
 * Valuation highly sensitive to interest rate movements, equity market fluctuation (volatility), guarantee in the money under market downturn sigificantly increase liabilities
 * LICAT transition from factor based to risk based approach
 * data quality issue, frequent recalibration
@@ -37,7 +37,7 @@ Saving for your retirement. Three different guarantee options:
 * policyholder reset behavior and withdrawals
 
 
-> AI in segregated fund valuation and risk mitigation:
+> **AI in segregated fund valuation and risk mitigation:**
 * Deep learning for liability estimation
 * AI-power tool (Robot advisor)
 * AI tool for LICAT updated segregated fund guarantee risk framework
