@@ -37,3 +37,16 @@ Risk control includes:
 * policyholder reset behavior and withdrawals
 
 
+AI in segregated fund valuation and risk mitigation:
+* Deep learning for liability estimation
+* AI-power tool (Robot advisor)
+* AI tool for LICAT updated segregated fund guarantee risk framework
+* AI models for policyholder behavior 
+* forecast economic capital requirements
+* detect anomalies in valuation inputs and outputs
+* Audit traceability through labeled data
+* Governance and control over financial reporting process
+
+
+
+ 
