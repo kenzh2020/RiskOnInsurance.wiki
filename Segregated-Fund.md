@@ -2,10 +2,22 @@
 Saving for your retirement. Three different guarantee options:
 
 > **1. GIF 75/75**
+* Lowest fee
+* More investment fund option
+* No less than 75% of investment paid to you at maturity or in event of death 
 
 > **2. GIF 75/100**
+* Lower fee leaving more to accumulate wealth
+* No less than 75% of investment paid at maturity
+* Up to 100% of investment paid in event of death
+* Automatic triennial death guarantee reset
+* More fund choice including equity
 
 > **3. GIF 100/100**
+* Up to 100% of investment returned in as few as 15 years
+* Up to 100% of investment paid in event of death
+* Automatic monthly maturity guarantee resets
+* Balanced funds for reduced volatility
 
 
 ***
