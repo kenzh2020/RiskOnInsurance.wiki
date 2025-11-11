@@ -7,3 +7,8 @@
 
 ***
 
+Longevity risk: mortality assumption, mortality improvement
+Investment Rate: corporate bond, credit rate (asset default rate)
+Expense: Fixed or variable
+Interest rate: MFAD, PFAD impact, based on A rated corporate bonds
+
